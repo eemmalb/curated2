@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curated by Emma Lago. Una colección que reúne ilustración, prendas y sus procesos creativos.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Curated by Emma Lago</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="page-bar">
+      <a class="brand-logo" href="#inicio" aria-label="Bershka, volver al inicio">
+        <img src="assets/bershka-logo.png" alt="Bershka" width="272" height="43">
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#coleccion">Colección</a>
+        <a href="#proceso">Proceso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="intro" id="coleccion" aria-labelledby="collection-title">
+      <h1 id="collection-title"><span>Curated by</span> Emma Lago</h1>
+      <nav class="chapter-nav" aria-label="Piezas de la colección">
+        <a href="#mono">Mono</a>
+        <a href="#camaleon">Camaleón</a>
+        <a href="#gato">Gato</a>
+      </nav>
+    </section>
+
+    <section class="chapter chapter-mono" id="mono" aria-labelledby="mono-title">
+      <div class="editorial">
+        <div class="film film-lead" id="proceso">
+          <video poster="assets/proceso-mono.webp" controls muted playsinline preload="none" aria-label="Proceso de Mono">
+            <source src="assets/proceso-mono.webm" type="video/webm">
+            <source src="assets/proceso-mono.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <article class="piece" data-piece>
+          <figure class="piece-photo mono-photo" id="mono-vistas">
+            <img src="assets/mono-espalda.webp" alt="Espalda de la sudadera Mono, con una ilustración en el hombro" width="1356" height="2200" loading="lazy" data-view="espalda">
+            <img src="assets/mono-frente.webp" alt="Frente de la sudadera granate Mono" width="1440" height="2091" loading="lazy" data-view="frente" hidden>
+          </figure>
+          <div class="piece-info">
+            <div>
+              <h2 id="mono-title">Mono</h2>
+              <p>Sudadera</p>
+            </div>
+            <div class="choice-group" role="group" aria-label="Vista de la sudadera Mono" data-choice="view">
+              <button type="button" aria-pressed="false" aria-controls="mono-vistas" data-value="frente">Frente</button>
+              <button type="button" aria-pressed="true" aria-controls="mono-vistas" data-value="espalda">Espalda</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter chapter-camaleon" id="camaleon" aria-labelledby="camaleon-title">
+      <div class="editorial">
+        <article class="piece">
+          <div class="piece-info piece-heading">
+            <div>
+              <h2 id="camaleon-title">Camaleón</h2>
+              <p>Bolso vaquero</p>
+            </div>
+          </div>
+          <div class="photo-pair">
+            <figure class="piece-photo">
+              <img src="assets/camaleon-frente.webp" alt="Frente del bolso vaquero Camaleón, con varios bolsillos" width="1440" height="1972" loading="lazy">
+              <figcaption>Frente</figcaption>
+            </figure>
+            <figure class="piece-photo">
+              <img src="assets/camaleon-espalda.webp" alt="Reverso del bolso vaquero con un camaleón ilustrado" width="1440" height="1939" loading="lazy">
+              <figcaption>Reverso</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <div class="film">
+          <video poster="assets/proceso-camaleon.webp" controls muted playsinline preload="none" aria-label="Proceso de Camaleón">
+            <source src="assets/proceso-camaleon.webm" type="video/webm">
+            <source src="assets/proceso-camaleon.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-gato" id="gato" aria-labelledby="gato-title">
+      <div class="editorial">
+        <div class="film">
+          <video poster="assets/proceso-gato.webp" controls muted playsinline preload="none" aria-label="Proceso de Gato">
+            <source src="assets/proceso-gato.webm" type="video/webm">
+            <source src="assets/proceso-gato.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <article class="piece" data-piece>
+          <div class="piece-info piece-heading">
+            <div>
+              <h2 id="gato-title">Gato</h2>
+              <p>Camiseta reversible</p>
+            </div>
+            <div class="choice-group" role="group" aria-label="Cara de la camiseta reversible" data-choice="side">
+              <button type="button" aria-pressed="true" aria-controls="gato-vistas" data-value="ilustrada">Manga clara</button>
+              <button type="button" aria-pressed="false" aria-controls="gato-vistas" data-value="oscura">Manga oscura</button>
+            </div>
+          </div>
+          <div class="photo-pair gato-pair" id="gato-vistas">
+            <figure class="piece-photo">
+              <img src="assets/gato-reversible-frente.webp" alt="Frente de la camiseta Gato con mangas claras" width="609" height="2200" loading="lazy" data-side="ilustrada">
+              <img src="assets/gato-frente.webp" alt="Frente de la camiseta Gato con mangas oscuras" width="619" height="2200" loading="lazy" data-side="oscura" hidden>
+              <figcaption>Frente</figcaption>
+            </figure>
+            <figure class="piece-photo">
+              <img src="assets/gato-reversible-espalda.webp" alt="Espalda de la camiseta Gato, con una ilustración en el hombro y mangas claras" width="621" height="2200" loading="lazy" data-side="ilustrada">
+              <img src="assets/gato-espalda.webp" alt="Espalda de la camiseta Gato con mangas oscuras" width="615" height="2200" loading="lazy" data-side="oscura" hidden>
+              <figcaption>Espalda</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-bar">
+      <span class="wordmark">Curated by Emma Lago</span>
+      <a href="#inicio">Volver al inicio</a>
+    </div>
+  </footer>
+
+</body>
+</html>
